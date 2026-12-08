@@ -1,5 +1,5 @@
 {
-  "version": "1.4.8",
-  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.8/RiderTime-1.4.8.apk",
-  "notes": "주문 팝업 5초 표시 후 배민 자동 열기. 표시 준비 시 '배달이 왔어요' 세 번 음성 안내 설정. 닫기·화면 이동 시 남은 안내와 자동 이동 취소. 기존 운행·수입 기록 유지."
+  "version": "1.4.13",
+  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.13/RiderTime-1.4.13.apk",
+  "notes": "오늘 탭에서 내 지역 날씨를 켜면 24시간 비·눈 예상 시간과 돌풍을 볼 수 있어요. 통계에서는 수입·운행 기록을 CSV로 내보내고 선택한 날짜를 삭제할 수 있어요. 휴대폰 저장공간을 80% 이상 쓰면 통계에 안내가 표시돼요."
 }
