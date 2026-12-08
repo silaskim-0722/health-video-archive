@@ -1,5 +1,5 @@
 {
-  "version": "1.4.13",
-  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.13/RiderTime-1.4.13.apk",
-  "notes": "오늘 탭에서 내 지역 날씨를 켜면 24시간 비·눈 예상 시간과 돌풍을 볼 수 있어요. 통계에서는 수입·운행 기록을 CSV로 내보내고 선택한 날짜를 삭제할 수 있어요. 휴대폰 저장공간을 80% 이상 쓰면 통계에 안내가 표시돼요."
+  "version": "1.4.14",
+  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.14/RiderTime-1.4.14.apk",
+  "notes": "통계에서 이번 주·지난주·이번 달의 총수입과 운행거리, 1km당 평균 수입을 먼저 볼 수 있어요. 설정에 제작자 오배달과 유튜브 채널을 추가하고 앱 권한과 업데이트 링크를 점검했어요."
 }
