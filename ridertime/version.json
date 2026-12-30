@@ -1,5 +1,5 @@
 {
-  "version": "1.4.15",
-  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.15/RiderTime-1.4.15.apk",
-  "notes": "배민과 쿠팡의 주문 알림을 구분하고, 운행 중 오늘 화면에서 5초 뒤 먼저 알림이 온 앱을 열어요. 상대 배차 끄기는 선택 사항으로 상대 앱 알림이 지원할 때만 한 번 요청해요. 실제로 꺼졌는지 상대 앱에서 확인해주세요."
+  "version": "1.4.16",
+  "apkUrl": "https://github.com/silaskim-0722/health-video-archive/releases/download/ridertime-v1.4.16/RiderTime-1.4.16.apk",
+  "notes": "같은 운행 중 다른 앱을 봐도 상대 배차 끄기 대기가 유지돼요. 오늘 화면은 주문 팝업으로, 다른 앱에서는 휴대폰 알림으로 알려드려요. 설정에서 수신 연결과 배민·쿠팡의 최근 수신 시각을 확인하세요. 배차 중지는 상대 앱의 알림이 지원할 때만 요청해요."
 }
